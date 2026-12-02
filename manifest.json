@@ -1,0 +1,35 @@
+{
+    "name": "Johan Stiven Bedoya Criollo - Hoja de Vida",
+    "short_name": "Johan Bedoya CV",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F4F7F8",
+    "theme_color": "#00897B",
+    "description": "Hoja de Vida de Johan Stiven Bedoya Criollo - Desarrollador Full Stack",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
